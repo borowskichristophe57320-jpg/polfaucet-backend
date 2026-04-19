@@ -1,0 +1,1 @@
+ALTER TABLE `wallets` MODIFY COLUMN `equippedItems` text;
